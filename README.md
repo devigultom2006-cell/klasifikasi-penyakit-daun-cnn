@@ -5,7 +5,7 @@ Proyek ini bertujuan untuk mengklasifikasikan penyakit pada daun tanaman tomat, 
 
 ## Identitas Mahasiswa
 - Nama: Devi Gultom
-- NIM: 2502050074
+- NIM: 2502050094
 - Kampus: Universitas HKBP Nommensen Pematangsiantar
 
 

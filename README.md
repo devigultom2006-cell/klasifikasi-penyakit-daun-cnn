@@ -4,7 +4,7 @@
 Proyek ini bertujuan untuk mengklasifikasikan penyakit pada daun tanaman tomat, kentang, dan jagung menggunakan metode Deep Learning dengan algoritma Convolutional Neural Network (CNN).
 
 ## Identitas Mahasiswa
-- Nama: Devi Gultom
+- Nama: Devi Saurina S.Gultom
 - NIM: 2502050094
 - Kampus: Universitas HKBP Nommensen Pematangsiantar
 

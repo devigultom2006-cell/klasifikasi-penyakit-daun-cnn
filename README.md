@@ -7,7 +7,7 @@ Proyek ini bertujuan untuk mengklasifikasikan penyakit pada daun tanaman tomat, 
 - Nama: Devi Gultom
 - NIM: 2502050074
 - Kampus: Universitas HKBP Nommensen Pematangsiantar
-- Dosen: Reagan Surbakti Saragih, S.Kom., M.Kom.
+
 
 ## Dataset
 Dataset yang digunakan adalah PlantVillage yang diperoleh dari Kaggle.

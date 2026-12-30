@@ -50,3 +50,10 @@ Aplikasi digunakan untuk mengunggah gambar daun dan mendapatkan hasil klasifikas
 
 ## Kesimpulan
 Model CNN berhasil digunakan untuk mengklasifikasikan penyakit daun tanaman tomat, kentang, dan jagung dengan akurasi pengujian sebesar 89,57%.
+
+
+## Link Aplikasi Prediksi
+
+Aplikasi klasifikasi penyakit daun tanaman dapat dicoba melalui link berikut:
+
+https://d548805f0ce93f54ce.gradio.live/

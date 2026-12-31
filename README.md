@@ -55,5 +55,4 @@ Model CNN berhasil digunakan untuk mengklasifikasikan penyakit daun tanaman toma
 ## Link Aplikasi Prediksi
 
 Aplikasi klasifikasi penyakit daun tanaman dapat dicoba melalui link berikut:
-
-https://d548805f0ce93f54ce.gradio.live/
+https://db86fc2a6975da7b37.gradio.live
